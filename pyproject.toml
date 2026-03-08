@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/ITValley-School/Jesusgraph"
+Homepage = "https://github.com/alex5685/SDK_AleGraph"
 
 [build-system]
 requires = ["setuptools>=61.0"]
